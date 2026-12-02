@@ -19,7 +19,7 @@ class Solution {
             {
                 sb.append(str);
             }
-            s=s.substring(0,start+1) + sb.toString()+s.substring(close+1);
+            s=s.substring(0,start+1) + sb.toString() + s.substring(close+1);
 
         }
         return s;
