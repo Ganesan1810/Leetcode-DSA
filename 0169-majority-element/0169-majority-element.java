@@ -19,18 +19,14 @@ class Solution {
     //         return nums[i];
     // }
     // return -1;
-    int voter=nums[0];
-    int votecount=1;
-    for(int i=1;i<nums.length;i++)
-    {
-        if(nums[i]==voter) ++votecount;
-        else --votecount;
-        if(votecount==0)
-        {
-            voter=nums[i];
-            votecount=1;
-        }
-    }
-    return voter;
-    }
+    int n=nums.length;
+   HashMap<Integer,Integer> map=new HashMap<>();
+   for(int ele:nums)
+   {
+        map.put(ele,map.getOrDefault(ele,0)+1);
+        if(map.get(ele)>n/2)
+            return ele;
+   }
+   return -1;
+}
 }
