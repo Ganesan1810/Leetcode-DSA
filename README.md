@@ -166,6 +166,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0169-majority-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0189-rotate-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0334-increasing-triplet-subsequence](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0605-can-place-flowers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0605-can-place-flowers/) | Easy |
@@ -211,6 +212,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0015-3sum](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0015-3sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0169-majority-element/) | Easy |
+| [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0912-sort-an-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0912-sort-an-array/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
@@ -245,6 +247,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -299,6 +302,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0136-single-number/) | Easy |
+| [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0338-counting-bits/) | Easy |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1611-minimum-one-bit-operations-to-make-integers-zero/) | Hard |
 ## Recursion
@@ -335,6 +339,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0001-two-sum/) | Easy |
 | [0169-majority-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0169-majority-element/) | Easy |
+| [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
@@ -352,6 +357,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0162-find-peak-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0162-find-peak-element/) | Medium |
+| [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0278-first-bad-version](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0704-binary-search/) | Easy |
