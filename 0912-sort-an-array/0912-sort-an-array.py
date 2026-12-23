@@ -18,12 +18,8 @@ class Solution:
                 else:
                     res.append(right[j])
                     j+=1
-            while i<len(left):
-                res.append(left[i])
-                i+=1
-            while j<len(right):
-                res.append(right[j])
-                j+=1
+            res.extend(left[i:])
+            res.extend(right[j:])
             return res
         nums=merge_sort(nums)
         return nums
