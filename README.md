@@ -259,6 +259,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1611-minimum-one-bit-operations-to-make-integers-zero/) | Hard |
+| [1922-count-good-numbers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 | [2169-count-operations-to-obtain-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -321,6 +322,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0206-reverse-linked-list](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0206-reverse-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0394-decode-string/) | Medium |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1611-minimum-one-bit-operations-to-make-integers-zero/) | Hard |
+| [1922-count-good-numbers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1922-count-good-numbers/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
