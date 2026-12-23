@@ -172,6 +172,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0334-increasing-triplet-subsequence](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0605-can-place-flowers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0605-can-place-flowers/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -217,6 +218,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0088-merge-sorted-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0912-sort-an-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0912-sort-an-array/) | Medium |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
@@ -295,6 +297,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0345-reverse-vowels-of-a-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0443-string-compression/) | Medium |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
@@ -363,6 +366,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0394-decode-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0394-decode-string/) | Medium |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0735-asteroid-collision](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Binary Search
@@ -391,6 +395,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0605-can-place-flowers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0605-can-place-flowers/) | Easy |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
@@ -435,6 +440,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
+| [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
