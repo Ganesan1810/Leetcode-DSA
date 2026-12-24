@@ -172,6 +172,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0334-increasing-triplet-subsequence](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0498-diagonal-traverse](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0605-can-place-flowers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0605-can-place-flowers/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -307,6 +308,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0498-diagonal-traverse](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [0735-asteroid-collision](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2169-count-operations-to-obtain-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
@@ -419,6 +421,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0498-diagonal-traverse](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
