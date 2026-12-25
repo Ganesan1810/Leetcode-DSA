@@ -281,6 +281,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1611-minimum-one-bit-operations-to-make-integers-zero/) | Hard |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -312,6 +313,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0735-asteroid-collision](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2169-count-operations-to-obtain-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -463,6 +465,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
