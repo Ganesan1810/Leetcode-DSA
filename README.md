@@ -337,6 +337,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0392-is-subsequence/) | Easy |
@@ -366,6 +367,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0394-decode-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0394-decode-string/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
@@ -494,4 +496,8 @@ It motivates me to keep solving more problems and improving my coding skills.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0078-subsets/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
