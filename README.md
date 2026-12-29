@@ -392,6 +392,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0175-combine-two-tables/) | Easy |
+| [0181-employees-earning-more-than-their-managers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0620-not-boring-movies](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0620-not-boring-movies/) | Easy |
 | [1393-capital-gainloss](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1393-capital-gainloss/) | Medium |
 | [1795-rearrange-products-table](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1795-rearrange-products-table/) | Easy |
