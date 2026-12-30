@@ -322,6 +322,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0136-single-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0338-counting-bits/) | Easy |
+| [0784-letter-case-permutation](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0784-letter-case-permutation/) | Medium |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1611-minimum-one-bit-operations-to-make-integers-zero/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
@@ -345,6 +346,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0392-is-subsequence](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0394-decode-string](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0394-decode-string/) | Medium |
 | [0443-string-compression](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0443-string-compression/) | Medium |
+| [0784-letter-case-permutation](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0784-letter-case-permutation/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
@@ -501,6 +503,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0078-subsets/) | Medium |
+| [0784-letter-case-permutation](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0784-letter-case-permutation/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
