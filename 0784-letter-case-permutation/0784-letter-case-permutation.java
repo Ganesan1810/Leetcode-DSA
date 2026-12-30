@@ -1,5 +1,5 @@
 class Solution {
-   public void permutation(char[] ch , int i,List<String> res)
+   public void permutation(char[] ch , int i, ArrayList<String> res)
     {
        if(i==ch.length)
        {
@@ -16,7 +16,7 @@ class Solution {
        else
             permutation(ch,i+1,res);
     }
-    
+
     public List<String> letterCasePermutation(String s) {
 
         ArrayList<String> res = new ArrayList<>();
