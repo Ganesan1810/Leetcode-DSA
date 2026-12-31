@@ -184,6 +184,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0875-koko-eating-bananas](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0912-sort-an-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0912-sort-an-array/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -222,6 +223,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0912-sort-an-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0912-sort-an-array/) | Medium |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1657-determine-if-two-strings-are-close](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
@@ -311,6 +313,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0059-spiral-matrix-ii](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0498-diagonal-traverse](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
 | [0735-asteroid-collision](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0735-asteroid-collision/) | Medium |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2169-count-operations-to-obtain-zero](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
@@ -469,6 +472,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [0950-reveal-cards-in-increasing-order](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2327-number-of-people-aware-of-a-secret/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
