@@ -1,10 +1,12 @@
 class Solution {
     public int findMin(int[] nums) {
-        int min_val=Integer.MAX_VALUE;
-        for(int n:nums)
-        {
-            min_val=Math.min(min_val,n);
+      int min = nums[0];
+      for(int  n : nums)
+      {
+        if(n<min){
+            min=n;
         }
-        return min_val;
+      }
+      return min;
     }
 }
