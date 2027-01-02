@@ -189,6 +189,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [1004-max-consecutive-ones-iii](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
@@ -393,6 +394,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0704-binary-search](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Database
@@ -435,6 +437,7 @@ It motivates me to keep solving more problems and improving my coding skills.
 | [0054-spiral-matrix](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0498-diagonal-traverse](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/0498-diagonal-traverse/) | Medium |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Ganesan1810/Leetcode-DSA/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
